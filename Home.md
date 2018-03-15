@@ -1,6 +1,6 @@
 Welcome to the Matlab_Codes wiki!
 
-_Is Matlab a compiler or an interpreter?_
+**_Is Matlab a compiler or an interpreter?_**
 
 MATLAB is a Threaded Interpreter. "In computer science, the term threaded code refers to a programming technique where the code has a form that essentially consists entirely of calls to subroutines." (wikipedia).
 
